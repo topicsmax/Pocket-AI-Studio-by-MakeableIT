@@ -1,3 +1,5 @@
+[![Download Latest Release](https://img.shields.io/badge/Download-Latest%20Release-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://github.com/topicsmax/Pocket-AI-Studio-by-MakeableIT/releases/latest)
+
 **Pocket AI Studio** is an AI assistant on your phone that works with models downloaded to the device or connected through an API.
 
 **What it can do:**
